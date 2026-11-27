@@ -2,8 +2,6 @@
 pragma solidity ^0.8.24;
 
 // SENTRYX hunt tests (27 Nov 2026), BriVault. Reuses BriVaultTest.setUp (fee 1.5%, start +2d, end +33d).
-// Run: forge test --match-contract SentryxPoc -vv
-// A FAIL means "investigate", not "bug confirmed".
 
 import {BriVaultTest} from "./briVault.t.sol";
 import {BriVault} from "../src/briVault.sol";
